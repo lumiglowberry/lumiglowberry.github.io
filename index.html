@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>LumiGlowBerry Store</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f5f5f5;
+text-align:center;
+}
+
+header{
+background:black;
+color:white;
+padding:20px;
+font-size:28px;
+}
+
+.products{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+width:220px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.price{
+font-size:20px;
+color:green;
+margin:10px 0;
+}
+
+button{
+background:black;
+color:white;
+border:none;
+padding:10px 20px;
+cursor:pointer;
+border-radius:6px;
+}
+
+button:hover{
+background:#444;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+LumiGlowBerry Online Store
+</header>
+
+<h2>Our Products</h2>
+
+<div class="products">
+
+<div class="My cart">
+<img src="https://via.placeholder.com/200">
+<h3>Hair Accessory</h3>
+<p class="price">₹199</p>
+<button onclick="buy()">Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/200">
+<h3>Bracelet</h3>
+<p class="price">₹299</p>
+<button onclick="buy()">Buy Now</button>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/200">
+<h3>Korean Model Clip</h3>
+<p class="price">₹149</p>
+<button onclick="buy()">Buy Now</button>
+</div>
+
+</div>
+
+<script>
+
+function buy(){
+alert("Order received! Payment page coming soon.");
+}
+
+</script>
+
+</body>
+</html>
